@@ -1,0 +1,114 @@
+.profile-page {
+  min-height: 100vh;
+  background: var(--color-bg-light);
+  padding: 100px 0 48px;
+}
+
+.profile-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  color: var(--color-accent);
+  font-size: 1.25rem;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.profile-header h1 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+}
+
+.profile-header .btn {
+  padding: 8px 20px;
+  font-size: 0.875rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.profile-card {
+  background: var(--color-white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.profile-card h3 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: 24px;
+}
+
+.profile-card .form-group label {
+  color: var(--color-text-dark);
+}
+
+.profile-card .form-group input {
+  color: var(--color-text-dark);
+  background: var(--color-bg-light);
+  border-color: #d0c8b8;
+}
+
+.profile-card .form-group input::placeholder {
+  color: rgba(28, 63, 31, 0.4);
+}
+
+.profile-success {
+  background: rgba(39, 174, 96, 0.1);
+  color: var(--color-success);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.profile-appointments {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-appointment {
+  padding: 16px;
+  background: var(--color-bg-light);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-accent);
+}
+
+.profile-appointment__date {
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.profile-appointment__status {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.profile-appointment__status[data-status='pending'] { color: #e67e22; }
+.profile-appointment__status[data-status='confirmed'] { color: var(--color-success); }
+.profile-appointment__status[data-status='completed'] { color: var(--color-primary); }
+.profile-appointment__status[data-status='cancelled'] { color: var(--color-error); }
+
+.profile-appointment__notes {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .profile-grid { grid-template-columns: 1fr; }
+  .profile-header { flex-direction: column; gap: 16px; text-align: center; }
+}
